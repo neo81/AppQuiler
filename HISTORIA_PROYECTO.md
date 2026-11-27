@@ -55,3 +55,5 @@ Se eliminó la ocultación de la barra al abrir fichas de reserva y formularios.
 Se simplificó el encabezado a pedido del propietario: menú a la izquierda, Gesell centrado y actualización a la derecha.
 
 - Apariencia clara, oscura y automática según el dispositivo, con preferencia local y paleta oscura inspirada en bosque y arena.
+
+- Ajuste de contraste del modo oscuro y tamaño de textos móviles en pantallas y formularios.

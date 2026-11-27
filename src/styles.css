@@ -109,3 +109,22 @@
 [data-theme=dark] .auth-page{background:#171d1b}[data-theme=dark] .invite-box code{background:#1b2520;color:#f2eee7;border-color:#718078}[data-theme=dark] .initial-loading-dots i{background:#e5b98e}
 [data-theme=dark] .mobile-nav-glass{background:rgba(41,53,46,.92);border-color:#718078;box-shadow:0 10px 28px #0006,inset 0 1px 0 #ffffff20}[data-theme=dark] .mobile-nav-active{background:#53624d;border-color:#e5b98e;box-shadow:none}[data-theme=dark] .mobile-nav-glass button{color:#d1dad2}[data-theme=dark] .mobile-nav-glass button.active{color:#ffe0bb}
 @media(max-width:700px){[data-theme=dark] .topbar{background:#1c2521f5}[data-theme=dark] .page-heading p,[data-theme=dark] .table-scroll .table-sub,[data-theme=dark] .pending-row span{color:#c0c9c2}}
+/* Legibilidad de textos y controles en toda la aplicación. */
+[data-theme=dark] .name-button,[data-theme=dark] .pending-row strong,[data-theme=dark] .overview-item strong,[data-theme=dark] .season-note h3,[data-theme=dark] .empty strong,[data-theme=dark] .empty h3{color:#f4eee5}
+[data-theme=dark] .name-button:hover{color:#ffddb9}
+[data-theme=dark] .field,[data-theme=dark] .overview-item>span,[data-theme=dark] .balance-row span,[data-theme=dark] .rate-row span,[data-theme=dark] .payment-row span,[data-theme=dark] .history-row span,[data-theme=dark] .history-row small,[data-theme=dark] .device-row span:not(.badge),[data-theme=dark] .invite-box p,[data-theme=dark] .invite-box small,[data-theme=dark] .price-preview span,[data-theme=dark] .availability small,[data-theme=dark] .guarantee-line span,[data-theme=dark] th,[data-theme=dark] .empty,[data-theme=dark] .back-button,[data-theme=dark] .search-field svg{color:#c7d1c9}
+[data-theme=dark] .availability{color:#b4e1c0}[data-theme=dark] .availability.conflict{color:#ffc0a8}
+[data-theme=dark] .stay.blocked{background:#59645e;color:#fff}[data-theme=dark] .stay.departure{background:#34473e;color:#ecf4eb;border-color:#a0c3ab}
+[data-theme=dark] .day-summary button{background:#3b4b40;color:#f2eee7}[data-theme=dark] .error-notice{background:#49302b;border-color:#bd8070;color:#ffded3}
+@media(max-width:700px){
+ .field,.field small,.settings-grid .card>p,.rate-row span,.balance-row span,.payment-row span,.history-row span,.history-row small,.device-row span:not(.badge),.invite-box p,.invite-box small,.availability,.availability small,.guarantee-card>p,.danger-zone p,.guest-card .muted-text,.price-preview span{font-size:15px;line-height:1.5}
+ .button,.text-button,.back-button,.guest-history-button,.block-row .button,.filters select{font-size:15px}
+ .overview-item>span,.overview-item small,.calendar-legend,.calendar-legend p{font-size:14px}
+ .overview-item strong{font-size:17px}
+ .stat-top>span,.stat-card p{font-size:14px;line-height:1.4}
+ .table-scroll td:nth-child(2)::before,.table-scroll td:nth-child(3)::before{font-size:16px}
+ [data-theme=dark] .table-scroll td:nth-child(2)::before,[data-theme=dark] .table-scroll td:nth-child(3)::before{color:#c7d1c9}
+}
+.today-date .day-number{color:#fff}
+[data-theme=dark] .today-date .day-number{color:#18201b}
+@media(max-width:700px){.calendar-week-events .week-stay{font-size:13px}}
