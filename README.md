@@ -151,3 +151,5 @@ La lista de reservas se ordena por fecha de ingreso ascendente, con la fecha de 
 La barra inferior móvil permanece disponible en todas las secciones y en la ficha de reserva. Los diálogos y el menú se superponen para permitir completar las operaciones.
 
 La barra superior se simplificó a menú, Gesell y actualizar datos; se retiraron la ruta de sección y el indicador decorativo de espacio privado.
+
+Apariencia: en Configuración se puede elegir Automático, Claro u Oscuro. Automático sigue el dispositivo; la preferencia se guarda en el navegador o PWA de cada dispositivo.

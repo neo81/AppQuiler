@@ -53,3 +53,5 @@ Se probó bajar otros 8 px la barra en modo PWA, usando el área segura menos 4 
 Se eliminó la ocultación de la barra al abrir fichas de reserva y formularios. La ficha conserva Reservas como sección activa. Se bajó otros 6 px en modo PWA, sujeto a prueba en dispositivo real.
 
 Se simplificó el encabezado a pedido del propietario: menú a la izquierda, Gesell centrado y actualización a la derecha.
+
+- Apariencia clara, oscura y automática según el dispositivo, con preferencia local y paleta oscura inspirada en bosque y arena.
